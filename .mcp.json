@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mcp-demo": {
+      "command": "npx",
+      "args": ["tsx", "/home/cristhian/programas/mcp-demo/server.ts"],
+      "env": {
+        "API_URL": "http://localhost:3000",
+        "API_JWT": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJKVGswU0w3c0k5T0tEUUNnX3RKc01RIiwic3ViIjoiMSIsImlhdCI6MTc5NjQ5NTU3MiwiZXhwIjoxNzk2NDk3MzcyfQ.K6PhdZhqcMoIfQPAj0O0qxkWUXJaBc0AGNeO5DnOkGU"
+      }
+    }
+  }
+}
